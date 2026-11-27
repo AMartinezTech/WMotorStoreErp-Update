@@ -5,10 +5,6 @@
   "checksum": "5B4CE7FD9EECE8A2F9B7685E8A18473C6BB74F0288005D4C2C380AA6B9B9D3CA",
   "releaseDate": "2026-11-28",
   "notes": [
-    "- Se agregó el maestro de cliente
-	-contactos y garantes
-     - Se modificó el escaneo en conciliación de inventario
-     	-Ahora solo se permite escaner Qr
-	-No se admite la digitación de chasis"
+    "1-Se agregó el maestro de cliente con contactos y garantes. 2-Se modificó el escaneo en conciliación de inventario. Ahora solo se permite escaner Qr, No se admite la digitación de chasis"
   ]
 }
