@@ -1,10 +1,14 @@
 {
-  "version": "1.0.0.8",
+  "version": "1.0.0.9",
   "mandatory": false,
-  "url": "https://github.com/AMartinezTech/WMotorStoreErp-Update/releases/download/v1.0.0.8/WIRM_1.0.0.8.zip",
-  "checksum": "95D1B6B7270F51935A7E87B8349407CE539AEB608C5F5025A3E9A78F91955FA2",
-  "releaseDate": "2026-11-10",
+  "url": "https://github.com/AMartinezTech/WMotorStoreErp-Update/releases/download/v1.0.0.9/WIRM_1.0.0.9.zip",
+  "checksum": "5B4CE7FD9EECE8A2F9B7685E8A18473C6BB74F0288005D4C2C380AA6B9B9D3CA",
+  "releaseDate": "2026-11-28",
   "notes": [
-    "Fix main form call to conduce frm"
+    "- Se agregó el maestro de cliente
+	-contactos y garantes
+     - Se modificó el escaneo en conciliación de inventario
+     	-Ahora solo se permite escaner Qr
+	-No se admite la digitación de chasis"
   ]
 }
