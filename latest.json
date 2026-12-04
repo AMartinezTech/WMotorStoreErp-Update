@@ -1,10 +1,10 @@
 {
-  "version": "1.0.0.10",
+  "version": "1.0.1.10",
   "mandatory": false,
-  "url": "https://github.com/AMartinezTech/WMotorStoreErp-Update/releases/download/v1.0.0.10/WIRM_1.0.0.10.zip",
-  "checksum": "4CB6F54AEE331030255B83F73A313EADCAB5389963ABA3F7CBF8EC0E6E619843",
-  "releaseDate": "2026-11-28",
+  "url": "https://github.com/AMartinezTech/WMotorStoreErp-Update/releases/download/v1.0.1.10/WIRM_1.0.1.10.zip",
+  "checksum": "A70A9FDC2830BB0E40C1CD4D9EDDF98C5BCC858D4F22D00833582F897A75A1C5",
+  "releaseDate": "2026-12-04",
   "notes": [
-    "Validaciones de Telefono, Documento de Identidad, Correo y codigo anterior"
+    "Correcion de escaneo en inventario"
   ]
 }
